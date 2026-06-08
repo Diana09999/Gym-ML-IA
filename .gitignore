@@ -1,0 +1,10 @@
+venv/
+.env
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.ipynb_checkpoints/
+mlruns/
+*.db
+.vscode/
